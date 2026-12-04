@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  padding: 24px;
+  background: white;
+  color: black;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+form label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 8px;
+  font: inherit;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.error {
+  color: darkred;
+}
+
+.conversation {
+  border: 1px solid #ccc;
+  margin: 12px 0;
+  padding: 8px 12px;
+}
